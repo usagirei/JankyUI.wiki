@@ -26,7 +26,7 @@ Data Binding is denoted by the `@Identifier` notation inside an *Attribute* of a
 
 All [**containers** and **controls**](reference-controls) support [resources](reference-resources).
 
-ResourceData Binding is denoted by the `#Identifier` notation inside an *Attribute* of a *Tag*
+Resource "Binding" is denoted by the `#Identifier` notation inside an *Attribute* of a *Tag*
 
 ## Example UI XML
 
