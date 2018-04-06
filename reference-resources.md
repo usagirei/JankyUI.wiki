@@ -31,13 +31,13 @@ Resource declaration on the XML side are put inside the `Resources` tags:
 </Resources>
 ```
 
-Resources "Bindings" on the XML side are identified by the # before the Member name inside the XML Node attribute:
+Resources "Bindings" on the XML side are identified by the `#` character before the Member name inside the XML Node attribute:
 ```xml
 <Label text='#ResourceString' />
 <Label image='#ResourceImage' />
 ```
 
-If your text has to start with the # character and it is not a Binding, escape it with another # character: 
+If your text has to start with `#` and it is not a Binding, escape it with another `#` character: 
 ```xml
 <Label text='##I Am Not a Resource' />
 ```
