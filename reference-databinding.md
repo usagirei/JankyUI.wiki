@@ -23,12 +23,12 @@ Binding targets names must adhere to the following format:
 
 ## Notation
 
-Bindings on the XML side are identified by the @ before the Member name inside the XML Node attribute:
+Bindings on the XML side are identified by the `@` chacater before the Member name inside the XML Node attribute:
 ```xml
 <Button text='@BoundProperty' on-click='@BoundMethod' />
 ```
 
-If your text has to start with the @ character and it is not a Binding, escape it with another @ character: 
+If your text has to start with `@` and it is not a Binding, escape it with another `@` character: 
 ```xml
 <Label text='@@I Am Not Bound' />
 ```
