@@ -60,7 +60,7 @@ public class ViewModel {
    public string MyTextboxValue { get; set; }
 
    // Callback
-   public void MyButtonCallback(JankyEventArgs<string> args) {
+   public void MyButtonCallback(JankyEventArgs args) {
       Console.WriteLine("Button '{0}' was Pressed!", args.Control);
    }
 }
