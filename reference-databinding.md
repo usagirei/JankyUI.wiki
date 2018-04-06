@@ -13,7 +13,7 @@ A private class behind a `object` member will ***not*** work
 ## Naming
 Binding targets names must adhere to the following format:
 * One character from A to Z or a underscore (No digits, Case insensitive)
-* One character from A to Z, 0 to 9, or a underscore (Case insensitive)
+* Any number of characters from A to Z, 0 to 9, or a underscore (Case insensitive)
 
 #### Valid Examples:
 `Identifier`, `_identifier`, `i_am_valid`, `_123`, `_abc123`
