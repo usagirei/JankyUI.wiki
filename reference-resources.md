@@ -58,18 +58,21 @@ AssemblyName is either the short name, or the fully qualified name of the assemb
 
 Some controls, such as [Select](reference-controls-select), support more than one item to display.
 
-Declaring two resources with the same key, will internally combine them into the appropriate representation for the target property:
+You may declare the array items by separating them with a `|` character:
+
+If your text has to have the `|` character, escape it with a backslash `\` (`My \| Text`)
+
+```xml
+<Resources>
+   <Resource key='StringArray' value='First Value|Second Value' />
+</Resources>
+```
+
+Declaring two resources with the same key, will also internally combine them into the appropriate representation for the target property:
 ```xml
 <Resources>
    <Resource key='StringArray' value='First Value' />
    <Resource key='StringArray' value='Second Value' />
-</Resources>
-```
-
-You may also manually declare the array items by separating them with a `|` character:
-```xml
-<Resources>
-   <Resource key='StringArray' value='First Value|Second Value' />
 </Resources>
 ```
 
@@ -78,10 +81,5 @@ Combining Image Resources is also valid
 <Resources>
    <Resource key='ImageArray' value='res:///Embedded/Resource/A.png;AssemblyName' />
    <Resource key='ImageArray' value='res:///Embedded/Resource/B.png;AssemblyName' />
-</Resources>
-```
-```xml
-<Resources>
-   <Resource key='ImageArray' value='res:///Embedded/Resource/A.png;AssemblyName|res:///Embedded/Resource/B.png;AssemblyName' />
 </Resources>
 ```
