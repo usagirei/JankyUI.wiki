@@ -2,7 +2,7 @@
 
 JankyUI Supports Resource "Binding".
 
-Similar to [Data Bindings](reference-databinding), these can be used to change what is displayed without changing the XML, but unlike databindings, these can't be changed once set.
+Similar to [Data Bindings](reference-databinding), these can be used to change what is displayed without changing the XML, but unlike data bindings, these can't be changed once set.
 
 Resources are also a standalone entity from the [ViewModel](reference-viewmodel).
 
