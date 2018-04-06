@@ -1,0 +1,34 @@
+# DataBinding
+
+JankyUI Supports Two-Way DataBinding.
+* Data is automatically read from your [ViewModel](reference-viewmodel) when it needs to be displayed
+* Data is automatically written to your [ViewModel](reference-viewmodel) when it has changed
+* Methods are automatically called when a [Control](reference-controls) is interacted with
+
+## Member Access
+Binding targets must be **public** Properties or Fields, static or instance, and their value must also be **public**.
+
+A private class behind a `object` member will ***not*** work
+
+## Naming
+Binding targets names must adhere to the following format:
+* One character from A to Z or a underscore (No digits, Case insensitive)
+* One character from A to Z, 0 to 9, or a underscore (Case insensitive)
+
+#### Valid Examples:
+`Identifier`, `_identifier`, `i_am_valid`, `_123`, `_abc123`
+
+#### Invalid Examples:
+`123abc`, `with spaces`, `special$character`
+
+## Notation
+
+Bindings on the XML side are identified by the @ before the Member name inside the XML Node attribute:
+```xml
+<Button text='@BoundProperty' on-click='@BoundMethod' />
+```
+
+If your text has to start with the @ character and it is not a Binding, escape it with another @ character: 
+```xml
+<Label text='@@I Am Not Bound' />
+```
