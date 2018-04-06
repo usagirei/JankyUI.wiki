@@ -5,6 +5,18 @@ JankyUI Supports Two-Way DataBinding.
 * Data is automatically written to your [ViewModel](reference-viewmodel) when it has changed
 * Methods are automatically called when a [Control](reference-controls) is interacted with
 
+## Data Context
+
+The initial data context is the [ViewModel](reference-viewmodel) passed when creating the JankyUI.
+
+At any [Control](reference-controls) XML Element you may change the datacontext to another one relative from its parent like so:
+
+```xml
+<Button data-context='@InnerDataContext' text='@BoundProperty' on-click='@BoundMethod' />
+```
+
+When used in Container Nodes, all children will also share the new Data Context.
+
 ## Member Access
 Binding targets must be **public** Properties or Fields, static or instance, and their value must also be **public**.
 
