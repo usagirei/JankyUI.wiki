@@ -4,6 +4,13 @@ JankyUI uses XML to represent a Window.
 
 Each *Tag* represent a part of the User Interface, with its *Attributes* determining how or what it displays/does.
 
+A Janky UI XML is Composed of:
+
+* `JankyUI` tag 
+  * With the `xmlns='janky://Schema/v1'` attribute/namespace for Schema Validation
+  * A `Window` tag [Required]
+  * A `Resources` Tag [Optional]
+
 ## Tags
 
 Tags are separated in two categories: [**Containers** and **Controls**](reference-controls)
