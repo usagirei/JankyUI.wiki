@@ -11,6 +11,7 @@ JankyUI has the following controls available:
 * [ScrollView](reference-controls-scrollview)
 
 **Controls**:
+* [Box](reference-controls-box)
 * [Button](reference-controls-button)
 * [Checkbox](reference-controls-checkbox)
 * [Label](reference-controls-label)
