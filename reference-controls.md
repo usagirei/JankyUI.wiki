@@ -4,13 +4,13 @@ A Control is a UI Element used to either handle how other controls are displayed
 
 JankyUI has the following controls available:
 
-**Containers**:
+#### Containers:
 * [Window](reference-controls-window)
 * [Area](reference-controls-area)
 * [Group](reference-controls-group)
 * [ScrollView](reference-controls-scrollview)
 
-**Controls**:
+#### Controls:
 * [Box](reference-controls-box)
 * [Button](reference-controls-button)
 * [Checkbox](reference-controls-checkbox)
