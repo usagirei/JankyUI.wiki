@@ -22,3 +22,10 @@ Similar to the [Box](reference-controls-box), but without a border.
 |max-width  |Float   |*maximum* width
 |max-height |Float   |*Maximum* height
 |stretch    |Option  |Stretch Mode (use along min/max attributes)<br />Possible Values: `none, vertical, horizontal, both`
+
+### Common Attributes (Not Bindable):
+
+|Name        |Type      |Description
+|-           |-         |-
+|name        |Identifier|Control Name. Used for Callbacks
+|data-context|Identifier|Changes Data Context Property

@@ -4,6 +4,14 @@ A Control is a UI Element used to either handle how other controls are displayed
 
 JankyUI has the following controls available:
 
+### Common Attributes
+
+*All* controls have a `name` and a `data-context` attribute, wether specified or not.
+These are *NOT* [bindable](reference-databinding), nor allowed as [resources](reference-resources)
+
+The `name` attribute is only useful for [callbacks](reference-callbacks)
+The `data-context` attribute will switch the current [data context](reference-databinding) for the current [control/container](reference-controls) and all its children
+
 ### Containers:
 
 Containers are controls that can have more child controls inside them, to determine how they are laid-out:

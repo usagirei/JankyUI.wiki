@@ -22,3 +22,10 @@ Similar to the [Label](reference-controls-label), but has a interactable part th
 |max-width  |Float   |*maximum* width
 |max-height |Float   |*Maximum* height
 |stretch    |Option  |Stretch Mode (use along min/max attributes)<br />Possible Values: `none, vertical, horizontal, both`
+
+### Common Attributes (Not Bindable):
+
+|Name        |Type      |Description
+|-           |-         |-
+|name        |Identifier|Control Name. Used for Callbacks
+|data-context|Identifier|Changes Data Context Property
