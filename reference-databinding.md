@@ -17,6 +17,12 @@ At any [Control](reference-controls) XML Element you may change the data context
 
 Note the `data-context` attribute **doesn't** receive the `@` character
 
+You may also delve multiple properties at once like so:
+
+```xml
+<Button data-context='InnerDataContext.WeNeedTo.GoDeeper' text='@BoundProperty' on-click='@BoundMethod' />
+```
+
 When used in Container Nodes, all children will also share the new Data Context.
 
 ## Member Access
