@@ -25,7 +25,7 @@ instead they keep their state until another one is pressed.
 |min-height |Float   |*Minimum* height
 |max-width  |Float   |*Maximum* width
 |max-height |Float   |*Maximum* height
-|stretch    |Option  |Stretch Mode (use along min/max attributes)<br />Possible Values: `none, vertical, horizontal, both`
+|stretch    |Option  |Stretch Mode (use along min/max attributes)<br />Possible Values: `none` `horizontal` `vertical` `both`
 
 ### Common Attributes (Not Bindable):
 
