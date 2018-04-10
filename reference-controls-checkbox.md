@@ -1,6 +1,6 @@
 # Checkbox
 
-Similar to the [Label](reference-controls-label), but has a interactable component that can be checked by the user.
+Similar to the [Label](reference-controls-label), but has a interactable part that can be checked by the user.
 
 # Attributes 
 
