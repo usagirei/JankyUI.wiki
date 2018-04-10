@@ -4,6 +4,8 @@ A Flexible-Size [Container](reference-controls#containers).
 
 Child Controls are Laid-out in either a Top-to-Bottom, or Left-to-Right fashion, depending on *type*
 
+You may also use the `<HorizontalGroup>` and `<VerticalGroup>` tags instead of `<Group type='...'>`
+
 #### Attributes:
 
 |Name       |Type   |Description
