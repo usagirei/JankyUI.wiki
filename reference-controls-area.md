@@ -6,9 +6,9 @@ Child Controls are Laid-out in a Top-to-Bottom fashion
 
 ### Attributes
 
-|Name|Type|Description
-|-|-|-
-|width|Float|Width
+|Name  |Type |Description
+|-     |-    |-
 |height|Float|Height
-|x|Float|X position (Top Left, Relative to Parent)
-|y|Float|Y position (Top Left, Relative to Parent)
+|width |Float|Width
+|x     |Float|X position (Top Left, Relative to Parent)
+|y     |Float|Y position (Top Left, Relative to Parent)
