@@ -9,8 +9,9 @@ JankyUI has the following controls available:
 *All* controls have a `name` and a `data-context` attribute, wether specified or not.
 These are *NOT* [bindable](reference-databinding), nor allowed as [resources](reference-resources)
 
-The `name` attribute is only useful for [callbacks](reference-callbacks)
-The `data-context` attribute will switch the current [data context](reference-databinding) for the current [control/container](reference-controls) and all its children
+The `name` attribute is only useful for [callbacks](reference-callbacks).
+
+The `data-context` attribute will switch the current [data context](reference-databinding) for the current [control/container](reference-controls) and all its children.
 
 ### Containers:
 
