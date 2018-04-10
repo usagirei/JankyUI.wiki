@@ -2,18 +2,23 @@
 
 Similar to the [Label](reference-controls-label), but has a interactable part that can be checked by the user.
 
-# Attributes 
+#### Attributes 
 
 |Name       |Type                |Description
 |-          |-                   |-
-|checked    |Boolean             |Checkbox State
-|height     |Float               |Height
-|image      |Image               |Image to be displayed, can be null
-|max-height |Float               |*Maximum* height
-|max-width  |Float               |*maximum* width
-|min-height |Float               |*Minimum* height
-|min-width  |Float               |*Minimum* width
-|on-change  |Callback\<Boolean\> |Called when the Checkbox state changes.<br />Argument determines checked state.
-|stretch    |Option              |Stretch Mode (use along min/max attributes)<br />Possible Values: `none, vertical, horizontal, both`
 |text       |String              |Text to be displayed, can be null
-|width      |Float               |Width
+|image      |Image               |Image to be displayed, can be null
+|checked    |Boolean             |Checkbox State
+|on-change  |Callback\<Boolean\> |Called when the Checkbox state changes.<br />Argument determines checked state.
+
+#### Layout Attributes:
+
+|Name       |Type    |Description
+|-          |-       |-
+|width      |Float   |Width
+|height     |Float   |Height
+|min-width  |Float   |*Minimum* width
+|min-height |Float   |*Minimum* height
+|max-width  |Float   |*maximum* width
+|max-height |Float   |*Maximum* height
+|stretch    |Option  |Stretch Mode (use along min/max attributes)<br />Possible Values: `none, vertical, horizontal, both`
