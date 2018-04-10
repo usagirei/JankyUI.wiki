@@ -9,7 +9,7 @@ JankyUI Supports Two-Way DataBinding.
 
 The initial data context is the [ViewModel](reference-viewmodel) passed when creating the JankyUI.
 
-At any [Control](reference-controls) XML Element you may change the data context to another one relative from its parent like so:
+At any [Control or Container](reference-controls) XML Element you may change the data context to another one relative from its parent like so:
 
 ```xml
 <Button data-context='InnerDataContext' text='@BoundProperty' on-click='@BoundMethod' />
