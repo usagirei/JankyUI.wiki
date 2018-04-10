@@ -3,6 +3,7 @@
   * [Syntax](reference-syntax)
   * [ViewModels](reference-viewmodel)
   * [DataBinding](reference-databinding)
+  * [Callbacks](reference-callbacks)
   * [Resources](reference-resources)
   * [Controls](reference-controls)
     * [Window](reference-controls-window)
