@@ -21,7 +21,7 @@ A Standalone Scrollbar
 |height     |Float   |Height
 |min-width  |Float   |*Minimum* width
 |min-height |Float   |*Minimum* height
-|max-width  |Float   |*maximum* width
+|max-width  |Float   |*Maximum* width
 |max-height |Float   |*Maximum* height
 |stretch    |Option  |Stretch Mode (use along min/max attributes)<br />Possible Values: `none, vertical, horizontal, both`
 
