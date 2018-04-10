@@ -12,7 +12,7 @@ The initial data context is the [ViewModel](reference-viewmodel) passed when cre
 At any [Control](reference-controls) XML Element you may change the data context to another one relative from its parent like so:
 
 ```xml
-<Button data-context='@InnerDataContext' text='@BoundProperty' on-click='@BoundMethod' />
+<Button data-context='InnerDataContext' text='@BoundProperty' on-click='@BoundMethod' />
 ```
 
 When used in Container Nodes, all children will also share the new Data Context.
