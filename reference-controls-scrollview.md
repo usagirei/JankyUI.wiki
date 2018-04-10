@@ -8,7 +8,7 @@ Child Controls are Laid-out in a Top-to-Bottom fashion.
 
 |Name       |Type   |Description
 |-          |-      |-
-|type       |Option |ScrollView layout type<br /> Possible Values: `vertical, horizontal`
+|type       |Option |ScrollView layout type<br /> Possible Values: **`horizontal`** `vertical`
 
 #### Layout Attributes:
 

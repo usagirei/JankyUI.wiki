@@ -1,14 +1,13 @@
 # Textbox
 
-A User Interactable Textbox.
-Defaults to Simple *type*
+An User Interactable Textbox.
 
 #### Attributes:
 
 |Name       |Type              |Description
 |-          |-                 |-
+|type       |Option            |Textbox Type<br /> Possible Values: **`simple`** `multiline` `password`
 |text       |String            |Current Value
-|type       |Option            |Textbox Type<br /> Possible Values: `simple, multiline, password`
 |mask       |Char              |Character mask for `password` type Textboxes.
 |max-lenght |Integer           |Maximum allowed number of characters
 |on-change  |Callback\<String\>|Called when the Textbox text changes

@@ -6,7 +6,7 @@ A Standalone Scrollbar
 
 |Name       |Type            |Description
 |-          |-               |-
-|type       |Option          |Orientation.<br />Possible Values: `horizontal, vertical`
+|type       |Option          |Orientation.<br />Possible Values: **`horizontal`** `vertical`
 |size       |Float           |Thickness
 |value      |Float           |Current Value
 |min-value  |Float           |Value at the Start (Left, Top) Position

@@ -8,7 +8,7 @@ Child Controls are Laid-out in either a Top-to-Bottom, or Left-to-Right fashion,
 
 |Name       |Type   |Description
 |-          |-      |-
-|type       |Option |Layout type<br /> Possible Values: `vertical, horizontal`
+|type       |Option |Layout type<br /> Possible Values: **`horizontal`** `vertical`
 
 #### Layout Attributes:
 

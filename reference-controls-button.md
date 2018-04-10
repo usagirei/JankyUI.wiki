@@ -3,16 +3,16 @@
 An Interactable Button.
 Can display Text, Image, or Both
 
-A Button of Repeat *type* will keep calling its callback while its held down.
-A Normal *type* button will call its call its callback once its no longer held down after being pressed (One Click Cycle).
+A Button of `repeat` type will keep calling its callback while its held down.
+A Button of `normal` type will only call its call its callback once its no longer held down after being pressed (One Click Cycle).
 
 #### Attributes:
 
 |Name       |Type    |Description
 |-          |-       |-
+|type       |Option  |Button Type.<br />Possible Values: **`normal`** `repeat`
 |text       |String  |Text to be displayed, can be null
 |image      |Image   |Image to be displayed, can be null
-|type       |Option  |Button Type.<br />Possible Values: `normal, repeat`
 |on-click   |Callback|Called when the button is clicked/held
 
 #### Layout Attributes:

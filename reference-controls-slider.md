@@ -1,16 +1,16 @@
 # Slider
 
-A Numeric Range Slider
+A Numeric Range Slider.
 
 #### Attributes:
 
-|Name       |Type            |Description
-|-          |-               |-
-|type       |Option          |Orientation.<br />Possible Values: `horizontal, vertical`
-|value      |Float           |Current Value
-|min-value  |Float           |Value at the Start (Left, Top) Position
-|max-value  |Float           |Value at the End (Right, Bottom) Position
-|on-change  |Callback<Float> |Called when the Slider value changes.
+|Name       |Type              |Description
+|-          |-                 |-
+|type       |Option            |Orientation.<br />Possible Values: **`horizontal`** `vertical`
+|value      |Float             |Current Value
+|min-value  |Float             |Value at the Start (Left, Top) Position
+|max-value  |Float             |Value at the End (Right, Bottom) Position
+|on-change  |Callback\<Float\> |Called when the Slider value changes.
 
 #### Layout Attributes:
 
