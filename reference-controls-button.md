@@ -4,6 +4,7 @@ An Interactable Button.
 Can display Text, Image, or Both
 
 A Button of `repeat` type will keep calling its callback while its held down.
+
 A Button of `normal` type will only call its call its callback once its no longer held down after being pressed (One Click Cycle).
 
 #### Attributes:

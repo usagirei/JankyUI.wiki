@@ -4,14 +4,14 @@ A Standalone Scrollbar
 
 #### Attributes:
 
-|Name       |Type            |Description
-|-          |-               |-
-|type       |Option          |Orientation.<br />Possible Values: **`horizontal`** `vertical`
-|size       |Float           |Thickness
-|value      |Float           |Current Value
-|min-value  |Float           |Value at the Start (Left, Top) Position
-|max-value  |Float           |Value at the End (Right, Bottom) Position
-|on-change  |Callback<Float> |Called when the Scrollbar value changes.
+|Name       |Type              |Description
+|-          |-                 |-
+|type       |Option            |Orientation.<br />Possible Values: **`horizontal`** `vertical`
+|size       |Float             |Thickness
+|value      |Float             |Current Value
+|min-value  |Float             |Value at the Start (Left, Top) Position
+|max-value  |Float             |Value at the End (Right, Bottom) Position
+|on-change  |Callback\<Float\> |Called when the Scrollbar value changes.
 
 #### Layout Attributes:
 

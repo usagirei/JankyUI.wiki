@@ -29,6 +29,12 @@ All [**containers** and **controls**](reference-controls) support [data binding]
 
 Data Binding is denoted by the `@Identifier` notation inside an *Attribute* of a *Tag*
 
+## Callbacks 
+
+Some [**controls**](reference-controls) support method binding for [callbacks](reference-callbacks).
+
+Method Binding is also denoted by the `@Identifier` notation inside an *Attribute* of a *Tag*
+
 ## Resources
 
 All [**containers** and **controls**](reference-controls) support [resources](reference-resources).
