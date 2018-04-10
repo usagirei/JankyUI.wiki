@@ -15,6 +15,8 @@ At any [Control](reference-controls) XML Element you may change the data context
 <Button data-context='InnerDataContext' text='@BoundProperty' on-click='@BoundMethod' />
 ```
 
+Note the `data-context` attribute **doesn't** receive the `@` character
+
 When used in Container Nodes, all children will also share the new Data Context.
 
 ## Member Access
