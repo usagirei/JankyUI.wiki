@@ -9,6 +9,7 @@
     * [Window](reference-controls-window)
     * [Area](reference-controls-area)
     * [Group](reference-controls-group)
+    * [Repeater](reference-controls-repeater)
     * [ScrollView](reference-controls-scrollview)
     * [Box](reference-controls-box)
     * [Button](reference-controls-button)
