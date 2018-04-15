@@ -17,7 +17,7 @@ Tags are separated in two categories: [**Containers** and **Controls**](referenc
 
 **Containers** can have children Tags, and are used to group controls in a particular way.
 
-These tags are Containers: `Window`, `Area`, `Group`, `ScrollView`
+These tags are Containers: `Window`, `Area`, `Group`, `ScrollView`, `Repeater`
 
 **Controls** on the other hand, are final nodes and can't have child nodes.
 
