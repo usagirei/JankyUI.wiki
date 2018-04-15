@@ -20,6 +20,7 @@ Containers are controls that can have more child controls inside them, to determ
 * [Area](reference-controls-area)
 * [Group](reference-controls-group)
 * [ScrollView](reference-controls-scrollview)
+* [Repeater](reference-controls-repeater)
 
 ### Controls:
 
